@@ -1,0 +1,17 @@
+{
+  "name": "sql-postgres-explain-query-tuning",
+  "displayName": "PostgreSQL Query Plan Analysis with EXPLAIN (ANALYZE, BUFFERS) (Phân tích Kế hoạch Truy vấn PostgreSQL với EXPLAIN (ANALYZE, BUFFERS))",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-postgres-explain-query-tuning",
+  "homepage": "https://github.com/vbc-official",
+  "description": "PostgreSQL Query Plan Analysis with EXPLAIN (ANALYZE, BUFFERS) | Phân tích Kế hoạch Truy vấn PostgreSQL với EXPLAIN (ANALYZE, BUFFERS) - Chẩn đoán truy vấn PostgreSQL chậm bằng cách",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-postgres-explain-query-tuning (Phân tích Kế hoạch Truy vấn PostgreSQL với EXPLAIN (ANALYZE, BUFFERS)) to my current task",
+    "Validate inputs and checklist for sql-postgres-explain-query-tuning"
+  ]
+}
